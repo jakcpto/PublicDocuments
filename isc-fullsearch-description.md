@@ -350,7 +350,6 @@
 - Расширение на дополнительные порталы
 - Внедрение advanced analytics
 
-Данное техническое задание обеспечивает создание современной, масштабируемой поисковой системы на базе OpenSearch, которая превосходит возможности традиционного поиска и предоставляет пользователям интеллектуальный, персонализированный опыт поиска по контенту порталов InterSystems.
 
 [1](https://docs.opensearch.org/latest/ml-commons-plugin/)
 [2](https://docs.opensearch.org/latest/ml-commons-plugin/integrating-ml-models/)
